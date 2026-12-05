@@ -1,0 +1,33 @@
+---
+import MetaTags from './MetaTags.astro';
+import Scripts from './Scripts.astro';
+import OpenGraph from './OpenGraph.astro';
+
+const { title = 'Arab Careers', ...props } = Astro.props;
+---
+
+<MetaTags />
+<OpenGraph />
+<Scripts />
+<link
+	rel='sitemap'
+	href='/sitemap.xml'
+/>
+<link
+	rel='icon'
+	type='image/svg+xml'
+	href='/favicon.svg'
+/>
+<link
+	rel='icon'
+	href='/favicon.ico'
+/>
+<link
+	rel='apple-touch-icon'
+	href='/apple-touch-icon.png'
+/>
+<link
+	rel='manifest'
+	href='manifest.json'
+/>
+<title>{title}</title>
